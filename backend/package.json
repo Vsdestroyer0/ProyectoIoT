@@ -1,0 +1,14 @@
+{
+  "name": "smartrack-equipo6-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend ligero SmartRack IoT (equipo 6): consulta el ESP32-C6, guarda el historial y lo sirve al dashboard.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
